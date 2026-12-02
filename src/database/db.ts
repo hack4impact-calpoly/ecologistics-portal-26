@@ -1,6 +1,6 @@
 import mongoose from "mongoose";
 
-// const url = process.env.MONGO_URI!;
+const url: string = process.env.MONGO_URI as string;
 let connection: typeof mongoose;
 
 /**
@@ -10,9 +10,7 @@ let connection: typeof mongoose;
  */
 const connectDB = async () => {
   if (!connection) {
-    // uncomment this line once you have the MONGO_URI set up
-    // connection = await mongoose.connect(url);
-    connection = mongoose; // remove this placeholder when enabling the connection
+    connection = await mongoose.connect(url);
     return connection;
   }
 };
