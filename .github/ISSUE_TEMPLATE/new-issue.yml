@@ -1,6 +1,5 @@
 name: New Issue
 description: Create a new issue
-title: ""
 projects: ["hack4impact-calpoly/82"] # if ur copying change this here
 
 body:
